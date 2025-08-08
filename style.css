@@ -1,0 +1,97 @@
+body {
+    margin: 30px;
+    font-family: Arial, sans-serif;
+    text-align: center; /* Center align all text and elements */
+    background: linear-gradient(to right, #53da73 10%, white 10%, white 90%, #53da73 90%);
+}
+
+nav {
+    margin-top: 20px;
+    display: flex;
+    justify-content: center;
+}
+
+nav button {
+    margin: 0; /* Remove margin between buttons */
+    padding: 10px 20px;
+    background-color: #5e046876; /* Button background color */
+    color: white; /* Button text color */
+    border: none; /* Remove border */
+    border-radius: 5px; /* Rounded corners */
+    cursor: pointer; /* Pointer cursor on hover */
+    font-size: 15px;
+}
+
+nav button + button {
+    margin-left: 10px; /* Optional: Add a small gap between buttons */
+}
+
+nav button:hover {
+    background-color: rgba(121, 2, 135, 0.463); /* Background color on hover */
+}
+
+h1 {
+    margin-bottom: 10px;
+}
+
+.main-video {
+    width: 80%;
+    max-width: none; /* Reduce max-width to make the video smaller */
+    height: auto;
+    display: block;
+    margin: 10px auto 0;
+}
+
+.main-image {
+    width: 80%;
+    height: auto;
+    max-width: none; /* Elimina cualquier limitación de ancho máximo */
+    display: block;
+    margin: 5px auto 0;
+}
+
+.main-text {
+    text-align: center;
+    margin-top: 20px;
+    padding: 20px;
+}
+
+.chart-container {
+    width: 80%;
+    display: flex;
+    flex-direction: column;
+    align-items: center; 
+    margin-top: 20px;
+    margin-left: 130px;
+}
+
+.chart {
+    width: 150px;
+    height: 300px;
+    margin: 20px 0; /* Add some margin for spacing */
+}
+
+#main-contentt {
+    width: 100%;
+    display: flex;
+    justify-content: center; /* Center align the images */
+    flex-wrap: wrap; /* Allow images to wrap to the next line */
+}
+
+.quote {
+    font-family: "Georgia", serif; /* Use a serif font for the quote */
+    font-size: 1.2em;
+    font-style: italic;
+    line-height: 1.5;
+    margin: 20px auto;
+    max-width: 600px; /* Adjust max-width as needed */
+}
+
+.author {
+    display: block;
+    margin-top: 10px;
+    text-align: right;
+    font-weight: bold;
+    font-size: 1em;
+    font-style: normal;
+}

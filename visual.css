@@ -1,0 +1,50 @@
+html, body {
+    height: 100%;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #e0e0e0;
+  }
+  
+  @keyframes walkanim {
+    0% { background-position: 0 0; }
+    12.5% { background-position: -100% 0; }
+    25% { background-position: -200% 0; }
+    37.5% { background-position: -300% 0; }
+    50% { background-position: -400% 0; }
+    62.5% { background-position: -500% 0; }
+    75% { background-position: -600% 0; }
+    87.5% { background-position: -700% 0; }
+    100% { background-position: -800% 0; }
+  }
+  
+  @keyframes stroll {
+    from { transform: translateX(-100%); }
+    to { transform: translateX(100%); }
+  }
+  
+  #walk-container {
+    display: inline-block;
+    position: relative;
+    width: 40%; /* Ajusta el ancho para que se vea bien en tu pantalla */
+    padding-bottom: 30%;
+    vertical-align: middle;
+    overflow: hidden;
+    animation: stroll 30s linear infinite;
+    border: 2px solid #000; /* Añade un borde para ver mejor el contenedor */
+  }
+  
+  #walk {
+    display: inline-block;
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 900%; /* Ajusta este valor al número de frames en la imagen */
+    height: 100%;
+    background-image: url('lineatimepo.svg'); /* Usa la ruta correcta a tu imagen */
+    background-repeat: no-repeat;
+    background-size: 900%; /* Ajusta este valor al número de frames en la imagen */
+    animation: walkanim 8s steps(8) infinite; /* Ajusta el número de steps al número de frames */
+  }
+  
